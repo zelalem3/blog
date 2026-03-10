@@ -1,0 +1,5 @@
+const web = "1:345010343412:web:14760f767545173b56fda1";
+const android = "1:345010343412:android:545a0b3e30df307c56fda1";
+const ios = "1:345010343412:ios:f24fe9f1a7205f9856fda1";
+const macos = "1:345010343412:ios:f24fe9f1a7205f9856fda1";
+const windows = "1:345010343412:web:28a5b68d007c202856fda1";

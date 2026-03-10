@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "345010343412",
+    "project_id": "zelalem-blog-app",
+    "storage_bucket": "zelalem-blog-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:345010343412:android:545a0b3e30df307c56fda1",
+        "android_client_info": {
+          "package_name": "com.example.blog"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAMtFdyfaDX963lkeDmIyUK6ZD7XhkWR0c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
